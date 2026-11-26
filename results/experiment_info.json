@@ -1,0 +1,20 @@
+{
+  "status": "finished_on_real_data",
+  "encoder": "mobilenet",
+  "classifier": "LogisticRegression(C=1, max_iter=3000)",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "augment_count": 5,
+  "num_classes": 3,
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  },
+  "warning": "Проверить источник данных и ручным просмотром исключить визуально похожие сцены между разбиениями. Это классификация вырезанных объектов, а не детекция нарушений на полных кадрах."
+}

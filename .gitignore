@@ -1,0 +1,17 @@
+
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Исходный датасет и подготовленные изображения
+data/*.zip
+data/processed/
+
+.pytest_cache/
+.vscode/
+
+.env
+*.key
